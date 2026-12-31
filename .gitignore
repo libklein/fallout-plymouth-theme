@@ -1,0 +1,14 @@
+# Generated theme assets & release archives (built by scripts/build.py & CI)
+build/
+dist/
+fallout-pipboy/
+
+# Local reference videos & throwaway prototypes
+*.mkv
+*.mp4
+prototype-*.html
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+.venv/
